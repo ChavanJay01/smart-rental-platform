@@ -1,5 +1,4 @@
-
-# 🏡 RentEase — Smart Rental Property Management System
+# 🏡 RentEase – Smart Rental Property Management System
 
 <p align="center">
   <img src="https://img.shields.io/badge/RentEase-Smart_Rental_Platform-7C3AED?style=for-the-badge" />
@@ -8,164 +7,230 @@
   <img src="https://img.shields.io/badge/PostgreSQL-Database-4169E1?style=for-the-badge&logo=postgresql" />
 </p>
 
-<h3 align="center">
-  A Modern Platform for Smarter Rental Property Management
-</h3>
+<h3 align="center">A Modern Platform for Smarter Rental Property Management</h3>
 
 <p align="center">
-  Simplifying property discovery, rental applications, digital leases,
-  billing, payments and maintenance management.
+  RentEase simplifies property discovery, rental applications, digital lease management,
+  billing, payments and maintenance operations through one centralized platform.
 </p>
 
 <p align="center">
   <a href="#overview">Overview</a> •
-  <a href="#features">Features</a> •
-  <a href="#technology-stack">Tech Stack</a> •
-  <a href="#screenshots">Screenshots</a> •
-  <a href="#installation">Installation</a>
+  <a href="#key-features">Features</a> •
+  <a href="#user-roles">User Roles</a> •
+  <a href="#technology-stack">Technology</a> •
+  <a href="#application-screenshots">Screenshots</a> •
+  <a href="#installation-and-setup">Installation</a>
 </p>
 
 ---
 
-## 📌 Overview
+## 📌 1. Project Overview
 
-RentEase is a full-stack Smart Rental Property Management System designed to digitize and simplify traditional rental operations.
+**RentEase – Smart Rental Property Management System** is a full-stack web application developed to simplify and digitize traditional rental property management operations.
 
-The platform connects tenants, property owners, property managers and administrators through a centralized application.
+Traditional rental management often involves manual paperwork, phone calls, spreadsheets and disconnected communication between tenants and property owners.
 
-It provides an integrated environment to discover rental properties, submit applications, manage leases, generate bills, track payments and handle maintenance requests.
+RentEase provides a centralized digital platform where tenants can explore properties, submit rental applications, manage leases, view bills, track payments and submit maintenance requests.
 
-### 🎯 Project Goals
+Property owners and managers can manage properties, monitor rental activities and handle tenant-related operations, while administrators oversee the overall platform.
 
-- Digitalize rental property management.
-- Simplify communication between tenants and property owners.
-- Automate rental application workflows.
-- Manage digital lease agreements.
-- Track rent, bills and payments.
-- Improve maintenance request handling.
-- Provide secure role-based access.
+### 🎯 Project Objectives
+
+- Digitize traditional rental property management.
+- Provide a centralized platform for tenants and property owners.
+- Simplify property discovery and rental applications.
+- Maintain digital lease agreements.
+- Organize rent billing and payment records.
+- Improve maintenance request management.
+- Provide role-based access and secure user authentication.
 
 ---
 
-## ✨ Features
+## ✨ 2. Key Features
 
 ### 🏠 Property Management
-- Add, update and delete properties.
-- Upload multiple property images.
-- View property details and rental prices.
+- Add, update and delete rental properties.
+- Upload and manage property images.
+- Display property information, location and rental prices.
 - Manage property availability.
 - Browse available rental properties.
 
-### 📝 Rental Applications
+### 📝 Rental Application Management
 - Submit rental applications.
-- Track application status.
+- View application details and status.
 - Approve or reject applications.
 - Maintain application history.
-- Create leases after approval.
+- Create lease agreements after application approval.
 
 ### 📄 Lease Management
-- Generate digital lease agreements.
-- Manage active and terminated leases.
-- Track lease dates.
-- Manage rent and security deposits.
-- Download lease agreements in PDF format.
+- Create and manage digital lease agreements.
+- View active and terminated leases.
+- Maintain lease start and end dates.
+- Manage rent and security deposit information.
+- Download lease documents in PDF format.
 
-### 💳 Billing & Payments
+### 💳 Billing and Payment Management
 - Generate rental bills.
-- Track monthly rent.
-- Manage payment status.
-- View billing history.
-- Download payment receipts.
+- Track monthly rental charges.
+- Monitor payment status.
+- Maintain billing and payment history.
+- Generate downloadable payment receipts.
 
 ### 🔧 Maintenance Management
-- Submit maintenance requests.
+- Submit property maintenance requests.
 - Assign maintenance tasks.
-- Track ticket progress.
-- Update maintenance status.
-- Monitor completed requests.
+- Track maintenance progress.
+- Update request status.
+- Monitor completed maintenance activities.
 
 ### 🔔 Notification Management
-- Application notifications.
-- Lease updates.
-- Payment notifications.
-- Maintenance updates.
-- Read and unread notification tracking.
+- Receive application updates.
+- View lease-related notifications.
+- Receive billing and payment updates.
+- Track maintenance notifications.
+- Manage read and unread notifications.
 
 ---
 
-## 👥 User Roles
+## 👥 3. User Roles and Responsibilities
 
-| Role | Responsibilities |
+| User Role | Responsibilities |
 |---|---|
-| Admin | Manage users and overall platform operations |
-| Property Owner | Manage owned properties and rental activities |
-| Property Manager | Manage assigned properties and tenant requests |
-| Tenant | Browse properties, apply, manage leases and payments |
+| Admin | Manages users, platform activities and overall system operations. |
+| Property Owner | Manages owned properties, rental activities and related information. |
+| Property Manager | Handles assigned properties, tenant applications and property operations. |
+| Tenant | Searches properties, submits applications, manages leases, views bills and payments. |
 
 ---
 
-## 🛠️ Technology Stack
+## 🛠️ 4. Technology Stack
 
-| Category | Technology |
+| Category | Technologies |
 |---|---|
-| Backend | Java 21 |
-| Framework | Spring Boot |
-| Frontend | HTML, CSS, JavaScript |
-| Frontend Framework | React (if used in the current build) |
-| CSS Framework | Tailwind CSS |
+| Programming Language | Java 21 |
+| Backend Framework | Spring Boot |
+| Frontend | HTML5, CSS3, JavaScript |
 | Database | PostgreSQL |
-| ORM | Spring Data JPA, Hibernate |
-| API | REST API |
+| ORM Framework | Spring Data JPA, Hibernate |
+| API Architecture | REST API |
 | Security | Spring Security, BCrypt, JWT (where configured) |
-| Build Tool | Maven, npm |
+| Build Tools | Maven, npm |
 | Version Control | Git, GitHub |
-| IDE | Eclipse, Visual Studio Code |
+| Development IDE | Eclipse, Visual Studio Code |
 | API Testing | Postman |
 
 ---
 
-## 📸 Screenshots
+## 📸 5. Application Screenshots
 
-### 1. Home Page
-Main landing page with property discovery and platform introduction.
+The following screenshots demonstrate the RentEase application's user interface, dashboards and major functionalities.
 
-![Home Page](screenshots/home.png)
+All screenshots are organized inside the `rentease-java/screenshots/` directory.
 
-### 2. User Registration
-Registration interface for tenants and property owners.
+### 5.1 Home Page
 
-![Registration](screenshots/register.png)
+The landing page introduces the RentEase platform and provides access to rental property discovery.
 
-### 3. Property Listings
-Property cards with images, prices, locations and availability.
+<p align="center">
+  <img src="rentease-java/screenshots/home.png" width="850" alt="RentEase Home Page"/>
+</p>
 
-![Properties](screenshots/properties.png)
+### 5.2 Home Page – Additional View
 
-### 4. Rental Applications
-Review and manage tenant applications.
+An additional view of the home interface and property discovery experience.
 
-![Applications](screenshots/applications.png)
+<p align="center">
+  <img src="rentease-java/screenshots/home1.png" width="850" alt="RentEase Home Page Additional View"/>
+</p>
 
-### 5. Lease Management
-View active and terminated lease agreements.
+### 5.3 User Registration – Create Account
 
-![Leases](screenshots/leases.png)
+The registration interface allows new users to create an account and access the platform.
 
-### 6. Billing & Payments
-Track rental bills and payment records.
+<p align="center">
+  <img src="rentease-java/screenshots/create account.png" width="850" alt="Create Account Registration Page"/>
+</p>
 
-![Billing](screenshots/billing.png)
+### 5.4 User Dashboard
 
-### 7. Notifications
-View rental, lease and maintenance notifications.
+The user interface provides access to account information and available platform activities.
 
-![Notifications](screenshots/notifications.png)
+<p align="center">
+  <img src="rentease-java/screenshots/user.png" width="850" alt="RentEase User Dashboard"/>
+</p>
 
-> Add your actual images inside the `screenshots` folder using the filenames shown above.
+### 5.5 Tenant Dashboard
+
+The tenant interface provides access to rental activities, property information and tenant-related operations.
+
+<p align="center">
+  <img src="rentease-java/screenshots/tenant.png" width="850" alt="RentEase Tenant Dashboard"/>
+</p>
+
+### 5.6 Property Owner Dashboard
+
+The property owner interface provides an overview of owned properties and rental management activities.
+
+<p align="center">
+  <img src="rentease-java/screenshots/propertyowner.png" width="850" alt="Property Owner Dashboard"/>
+</p>
+
+### 5.7 Property Listings – View 1
+
+Displays rental property information and available property listings.
+
+<p align="center">
+  <img src="rentease-java/screenshots/property1.png" width="850" alt="Property Listings View 1"/>
+</p>
+
+### 5.8 Property Listings – View 2
+
+An additional property listing interface showing rental property details.
+
+<p align="center">
+  <img src="rentease-java/screenshots/property2.png" width="850" alt="Property Listings View 2"/>
+</p>
+
+### 5.9 Rental Booking and Applications
+
+The booking application interface demonstrates the rental application process.
+
+<p align="center">
+  <img src="rentease-java/screenshots/booking app.png" width="850" alt="Rental Booking Application"/>
+</p>
+
+### 5.10 Lease Management
+
+The lease management interface provides access to lease information and rental agreements.
+
+<p align="center">
+  <img src="rentease-java/screenshots/leases.png" width="850" alt="Lease Management Dashboard"/>
+</p>
+
+### 5.11 Billing Management
+
+The billing interface provides access to rental bills and payment-related information.
+
+<p align="center">
+  <img src="rentease-java/screenshots/billing.png" width="850" alt="Billing Management Dashboard"/>
+</p>
+
+### 5.12 Notification Management
+
+The notification interface displays application updates and other rental-related notifications.
+
+<p align="center">
+  <img src="rentease-java/screenshots/notification.png" width="850" alt="Notification Management Dashboard"/>
+</p>
 
 ---
 
-## 🏗️ System Architecture
+## 🏗️ 6. System Architecture
+
+RentEase follows a layered application architecture to maintain separation of responsibilities and improve maintainability.
+
+### Architecture Flow
 
 ```text
              USERS
@@ -179,30 +244,33 @@ View rental, lease and maintenance notifications.
                v
        SPRING BOOT BACKEND
                |
-       -------------------
-       |         |       |
-       v         v       v
-  Controller  Service Repository
-                         |
-                         v
-                     Hibernate
-                         |
-                         v
-                     PostgreSQL
+       +-------+-------+
+       |       |       |
+       v       v       v
+  Controller Service Repository
+                       |
+                       v
+                   Hibernate
+                       |
+                       v
+                   PostgreSQL
 ```
 
-### Architecture Layers
+### Architecture Components
 
-- **Controller:** Handles HTTP requests.
-- **Service:** Implements business logic.
-- **Repository:** Handles database operations.
-- **Entity:** Represents database tables.
-- **DTO:** Transfers application data.
-- **Security:** Handles authentication and authorization.
+| Component | Responsibility |
+|---|---|
+| Controller | Handles incoming HTTP requests and API responses. |
+| Service | Implements application business logic. |
+| Repository | Performs database operations. |
+| Entity | Represents database tables and records. |
+| DTO | Transfers data between application layers. |
+| Security | Manages authentication and authorization. |
+| Database | Stores application and user information. |
 
 ---
 
-## 📂 Project Structure
+## 📂 7. Project Structure
 
 ```text
 smart-rental-platform/
@@ -212,7 +280,7 @@ smart-rental-platform/
 │   ├── src/
 │   │   └── main/
 │   │       ├── java/
-│   │       │   └── .../
+│   │       │   └── ...
 │   │       │       ├── controller/
 │   │       │       ├── service/
 │   │       │       ├── repository/
@@ -230,32 +298,47 @@ smart-rental-platform/
 │   │   ├── package.json
 │   │   └── vite.config.js
 │   │
+│   ├── screenshots/
+│   │   ├── billing.png
+│   │   ├── booking app.png
+│   │   ├── create account.png
+│   │   ├── home.png
+│   │   ├── home1.png
+│   │   ├── leases.png
+│   │   ├── notification.png
+│   │   ├── property1.png
+│   │   ├── property2.png
+│   │   ├── propertyowner.png
+│   │   ├── tenant.png
+│   │   └── user.png
+│   │
 │   └── pom.xml
-│
-├── screenshots/
 │
 └── README.md
 ```
 
 ---
 
-## ⚙️ Installation
+## ⚙️ 8. Installation and Setup
 
 ### Prerequisites
 
-Install the following:
+Install the following software before running the project:
 
-- Java JDK 21
+- Java Development Kit (JDK 21)
 - PostgreSQL
 - Apache Maven
 - Node.js and npm
 - Git
+- Eclipse IDE or Visual Studio Code
 
-### Step 1: Clone Repository
+### Step 1: Clone the Repository
 
 ```bash
 git clone https://github.com/ChavanJay01/smart-rental-platform.git
 ```
+
+Navigate to the project directory:
 
 ```bash
 cd smart-rental-platform
@@ -263,13 +346,15 @@ cd smart-rental-platform
 
 ### Step 2: Create PostgreSQL Database
 
+Open PostgreSQL or pgAdmin and execute:
+
 ```sql
 CREATE DATABASE rentease_db;
 ```
 
-### Step 3: Configure Database
+### Step 3: Configure Database Connection
 
-Update your `application.properties` file:
+Open `application.properties` and configure your database credentials:
 
 ```properties
 spring.datasource.url=jdbc:postgresql://localhost:5432/rentease_db
@@ -280,17 +365,23 @@ spring.jpa.hibernate.ddl-auto=update
 spring.jpa.show-sql=true
 ```
 
-### Step 4: Run Backend
+Replace the username and password with your actual PostgreSQL credentials.
+
+### Step 4: Run the Backend
+
+Open the terminal:
 
 ```bash
 cd rentease-java
 ```
 
+Run the Spring Boot application:
+
 ```bash
 mvn spring-boot:run
 ```
 
-### Step 5: Run Frontend
+### Step 5: Run the Frontend
 
 Open another terminal:
 
@@ -298,65 +389,70 @@ Open another terminal:
 cd rentease-java/frontend
 ```
 
-Install dependencies:
+Install frontend dependencies:
 
 ```bash
 npm install
 ```
 
-Start frontend:
+Start the frontend development server:
 
 ```bash
 npm run dev
 ```
 
-Open the local URL displayed in your terminal.
+Open the local URL displayed in the terminal.
 
 ---
 
-## 🔐 Security
+## 🔐 9. Security Implementation
 
-- Role-based authorization.
-- Secure password hashing.
-- Authentication and authorization.
+RentEase incorporates security mechanisms to protect user information and control application access.
+
+- Role-based access control.
+- Secure password hashing using BCrypt.
+- User authentication and authorization.
 - Protected application endpoints.
 - Input validation.
-- Controlled access to user information.
+- Controlled access to user-specific information.
 
 ---
 
-## 🚀 Future Enhancements
+## 🚀 10. Future Enhancements
+
+The following enhancements can further improve the RentEase platform:
 
 - Online payment gateway integration.
-- Email and SMS notifications.
-- Advanced property search.
-- Analytics and reporting dashboard.
+- Email and SMS notification services.
+- Advanced property search and filtering.
+- Analytics and reporting dashboards.
 - Digital signature integration.
 - Cloud deployment.
 - Automated CI/CD pipeline.
-- Mobile application support.
+- Dedicated mobile application.
 
 ---
 
-## 🎓 Academic Project Details
+## 🎓 11. Academic Project Information
 
 | Field | Details |
 |---|---|
 | Project Name | RentEase |
 | Project Title | Smart Rental Property Management System |
 | Project Type | Full-Stack Web Application |
+| Academic Program | Master of Computer Applications (MCA) |
 | Domain | Software Development |
-| Academic Program | MCA |
 | Backend | Java, Spring Boot |
+| Frontend | HTML, CSS, JavaScript |
 | Database | PostgreSQL |
 
 ---
 
-## 👨‍💻 Developer
+## 👨‍💻 12. Developer Information
 
 ### Jay Chavan
 
-Java Developer | Software Development Enthusiast
+**Java Developer | Software Development Enthusiast**
 
 <p>
   <a href="https://github.com/ChavanJay01">
@@ -369,14 +465,14 @@ Java Developer | Software Development Enthusiast
 
 ---
 
-## 📜 License
+## 📜 13. License
 
 This project is developed for academic and educational purposes.
 
 ---
 
 <p align="center">
-  <b>RentEase — Simplifying Rental Property Management.</b>
-  <br>
+  <b>RentEase – Simplifying Rental Property Management.</b>
+  <br/>
   Designed and Developed with ❤️
 </p>
