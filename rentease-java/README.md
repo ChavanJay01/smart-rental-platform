@@ -133,7 +133,7 @@ All screenshots are organized inside the `rentease-java/screenshots/` directory.
 The landing page introduces the RentEase platform and provides access to rental property discovery.
 
 <p align="center">
-  <img src="rentease-java/screenshots/home.png" width="850" alt="RentEase Home Page"/>
+  <img src="screenshots/home.png" width="550" alt="RentEase Home Page"/>
 </p>
 
 ### 5.2 Home Page – Additional View
@@ -141,7 +141,7 @@ The landing page introduces the RentEase platform and provides access to rental 
 An additional view of the home interface and property discovery experience.
 
 <p align="center">
-  <img src="rentease-java/screenshots/home1.png" width="850" alt="RentEase Home Page Additional View"/>
+  <img src="screenshots/home1.png" width="550" alt="RentEase Home Page Additional View"/>
 </p>
 
 ### 5.3 User Registration – Create Account
@@ -149,7 +149,7 @@ An additional view of the home interface and property discovery experience.
 The registration interface allows new users to create an account and access the platform.
 
 <p align="center">
-  <img src="rentease-java/screenshots/create account.png" width="850" alt="Create Account Registration Page"/>
+  <img src="screenshots/create account.png" width="550" alt="Create Account Registration Page"/>
 </p>
 
 ### 5.4 User Dashboard
@@ -157,7 +157,7 @@ The registration interface allows new users to create an account and access the 
 The user interface provides access to account information and available platform activities.
 
 <p align="center">
-  <img src="rentease-java/screenshots/user.png" width="850" alt="RentEase User Dashboard"/>
+  <img src="screenshots/user.png" width="550" alt="RentEase User Dashboard"/>
 </p>
 
 ### 5.5 Tenant Dashboard
@@ -165,7 +165,7 @@ The user interface provides access to account information and available platform
 The tenant interface provides access to rental activities, property information and tenant-related operations.
 
 <p align="center">
-  <img src="rentease-java/screenshots/tenant.png" width="850" alt="RentEase Tenant Dashboard"/>
+  <img src="screenshots/tenant.png" width="550" alt="RentEase Tenant Dashboard"/>
 </p>
 
 ### 5.6 Property Owner Dashboard
@@ -173,7 +173,7 @@ The tenant interface provides access to rental activities, property information 
 The property owner interface provides an overview of owned properties and rental management activities.
 
 <p align="center">
-  <img src="rentease-java/screenshots/propertyowner.png" width="850" alt="Property Owner Dashboard"/>
+  <img src="screenshots/propertyowner.png" width="550" alt="Property Owner Dashboard"/>
 </p>
 
 ### 5.7 Property Listings – View 1
@@ -181,7 +181,7 @@ The property owner interface provides an overview of owned properties and rental
 Displays rental property information and available property listings.
 
 <p align="center">
-  <img src="rentease-java/screenshots/property1.png" width="850" alt="Property Listings View 1"/>
+  <img src="screenshots/property1.png" width="550" alt="Property Listings View 1"/>
 </p>
 
 ### 5.8 Property Listings – View 2
@@ -189,7 +189,7 @@ Displays rental property information and available property listings.
 An additional property listing interface showing rental property details.
 
 <p align="center">
-  <img src="rentease-java/screenshots/property2.png" width="850" alt="Property Listings View 2"/>
+  <img src="screenshots/property2.png" width="550" alt="Property Listings View 2"/>
 </p>
 
 ### 5.9 Rental Booking and Applications
@@ -197,7 +197,7 @@ An additional property listing interface showing rental property details.
 The booking application interface demonstrates the rental application process.
 
 <p align="center">
-  <img src="rentease-java/screenshots/booking app.png" width="850" alt="Rental Booking Application"/>
+  <img src="screenshots/booking app.png" width="550" alt="Rental Booking Application"/>
 </p>
 
 ### 5.10 Lease Management
@@ -205,7 +205,7 @@ The booking application interface demonstrates the rental application process.
 The lease management interface provides access to lease information and rental agreements.
 
 <p align="center">
-  <img src="rentease-java/screenshots/leases.png" width="850" alt="Lease Management Dashboard"/>
+  <img src="screenshots/leases.png" width="550" alt="Lease Management Dashboard"/>
 </p>
 
 ### 5.11 Billing Management
@@ -213,7 +213,7 @@ The lease management interface provides access to lease information and rental a
 The billing interface provides access to rental bills and payment-related information.
 
 <p align="center">
-  <img src="rentease-java/screenshots/billing.png" width="850" alt="Billing Management Dashboard"/>
+  <img src="screenshots/billing.png" width="550" alt="Billing Management Dashboard"/>
 </p>
 
 ### 5.12 Notification Management
@@ -221,7 +221,7 @@ The billing interface provides access to rental bills and payment-related inform
 The notification interface displays application updates and other rental-related notifications.
 
 <p align="center">
-  <img src="rentease-java/screenshots/notification.png" width="850" alt="Notification Management Dashboard"/>
+  <img src="screenshots/notification.png" width="550" alt="Notification Management Dashboard"/>
 </p>
 
 ---
