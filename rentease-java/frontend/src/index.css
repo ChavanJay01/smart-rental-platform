@@ -1,0 +1,68 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply text-slate-700;
+    font-family: "Poppins", system-ui, sans-serif;
+    background-color: #F3F1FB;
+    background-image:
+      radial-gradient(at 15% 10%, rgba(124, 58, 237, 0.14) 0px, transparent 55%),
+      radial-gradient(at 85% 15%, rgba(34, 211, 238, 0.12) 0px, transparent 50%),
+      radial-gradient(at 50% 90%, rgba(245, 158, 11, 0.10) 0px, transparent 50%);
+    background-attachment: fixed;
+  }
+}
+
+@layer components {
+  /* 3D gradient button with a real press effect */
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-2xl px-6 py-3 text-sm font-semibold text-white transition-all duration-150;
+    background: linear-gradient(135deg, #8B5CF6 0%, #7C3AED 55%, #6D28D9 100%);
+    box-shadow: 0 1px 0 rgba(255,255,255,0.25) inset, 0 8px 20px -4px rgba(124,58,237,0.5), 0 2px 4px rgba(30,27,58,0.15);
+  }
+  .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 1px 0 rgba(255,255,255,0.3) inset, 0 14px 28px -6px rgba(124,58,237,0.55), 0 4px 8px rgba(30,27,58,0.18); }
+  .btn-primary:active { transform: translateY(0); box-shadow: 0 1px 0 rgba(255,255,255,0.2) inset, 0 4px 10px -2px rgba(124,58,237,0.4); }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-2xl border border-white/60 bg-white/70 px-6 py-3 text-sm font-semibold text-secondary backdrop-blur-md transition-all duration-150;
+    box-shadow: 0 1px 0 rgba(255,255,255,0.6) inset, 0 4px 12px -2px rgba(30,27,58,0.08);
+  }
+  .btn-secondary:hover { @apply border-primary/40 text-primary; transform: translateY(-1px); box-shadow: 0 1px 0 rgba(255,255,255,0.6) inset, 0 8px 18px -4px rgba(124,58,237,0.25); }
+
+  /* Glassmorphic 3D card - the core visual identity */
+  .card {
+    @apply rounded-3xl border border-white/60 bg-white/75 backdrop-blur-xl transition-all duration-200;
+    box-shadow: 0 1px 0 rgba(255,255,255,0.7) inset, 0 2px 4px rgba(30,27,58,0.05), 0 16px 32px -12px rgba(124,58,237,0.16);
+  }
+  .card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 1px 0 rgba(255,255,255,0.8) inset, 0 4px 8px rgba(30,27,58,0.07), 0 24px 48px -14px rgba(124,58,237,0.24);
+  }
+
+  .input-field {
+    @apply w-full rounded-2xl border border-slate-200/80 bg-white/90 px-4 py-2.5 text-sm outline-none transition-all duration-150;
+  }
+  .input-field:focus { @apply border-primary ring-4; --tw-ring-color: rgba(124, 58, 237, 0.15); box-shadow: 0 4px 12px -4px rgba(124,58,237,0.2); }
+}
+
+.font-display { font-family: "Poppins", system-ui, sans-serif; }
+.font-800 { font-weight: 800; }
+.font-700 { font-weight: 700; }
+
+@keyframes fadeIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+.fade-in { animation: fadeIn 0.3s ease; }
+
+@keyframes floatSlow { 0%, 100% { transform: translateY(0) rotate(0deg); } 50% { transform: translateY(-14px) rotate(1.5deg); } }
+.float-blob { animation: floatSlow 7s ease-in-out infinite; }
+
+/* Soft floating gradient blobs for hero/decorative sections - the "3D web" feel */
+.blob {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(50px);
+  opacity: 0.55;
+  pointer-events: none;
+  z-index: 0;
+}

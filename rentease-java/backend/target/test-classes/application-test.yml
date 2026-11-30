@@ -1,0 +1,25 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:rentease_test;DB_CLOSE_DELAY=-1;MODE=PostgreSQL
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+    database-platform: org.hibernate.dialect.H2Dialect
+    open-in-view: false
+app:
+  jwt:
+    secret: test-secret-key-for-integration-tests-only-not-for-production-use-0123456789
+    expiration-ms: 3600000
+  cors:
+    allowed-origins: http://localhost:3001
+  upload:
+    folder: build/test-uploads
+    max-images-per-property: 10
+  late-fee:
+    grace-period-days: 5
+    fixed-fee: 500
+    percentage-fee: 2
+    max-fee: 2000

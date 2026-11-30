@@ -1,0 +1,19 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:rentease_test;MODE=PostgreSQL;DB_CLOSE_DELAY=-1
+    driver-class-name: org.h2.Driver
+    username: postgres
+    password: root123
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+    database-platform: org.hibernate.dialect.H2Dialect
+app:
+  upload:
+    folder: build/test-uploads
+    max-images-per-property: 10
+  jwt:
+    secret: test-only-secret-key-not-for-production-use-0123456789
+    expiration-ms: 3600000
+  cors:
+    allowed-origins: http://localhost:5173
